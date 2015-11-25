@@ -6,7 +6,11 @@ Nowadays, at an IXP there are usually a lot of peers running routers not capable
 This document is about a means to signal RPKI and BGPSec validation done at the route-server to peers. The way of signalling should be equal at all IXPs offering this service so that customers can easily consume this service.
 
 ## Current Situations
-* AMS-IX Falcon: AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
+* AMS-IX Falcon (http://www.ams-ix.net): AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
  * Prefix has ROA status: VALID (6777:65012)
  * Prefix has ROA status: INVALID (6777:65022)
  * Prefix has ROA status: UNKNOWN (6777:65023)
+* DE-CIX (http://www.de-cix.net): Is currently designing and testing a solution.
+* Lyonix (http://www.lyonix.net) / Rezopole: Is currently executing RPKI validation with sharing the result.
+* Nicix (http://www.nicix.net) / Rezopole: see Lyonix
+* JPNAP (http://www.jpnap.net/english/): RPKI validation is currently tested.
