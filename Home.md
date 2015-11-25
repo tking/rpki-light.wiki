@@ -28,7 +28,7 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 
 ## Goals
 * Coin an Internet Draft that defines how RPKI and BGPSec validation results are signalled from a router-server to peers.
-* Implement the Internet Draft within the Euro-IX community - only for IXPs offering a RPKI and BGPSec validation service at the route-server.
+* Implement the Internet Draft within the Euro-IX community - only for IXPs offering a RPKI and BGPSec validation service at the route-server. Implementation is done only on a voluntary basis.
 
 ## Current Situations
 * AMS-IX Falcon (http://www.ams-ix.net): AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
