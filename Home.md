@@ -12,7 +12,7 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 4. The proposed solution must be easy to implement in up-to-date BGP speakers (e.g., configure a filter).
 5. The IXP (=AS number) signalling RPKI / BGPSec validation results must be identifiable by the peer receiving the BGP announcement.
 
-## Implementation
+## Discussion about Implementation
 ### Objective 4
 * Well-known BGP Communities (RFC1997) or Extended BGP Communities (RFC4630) could be used for this. Well-known BGP communities / Extended BGP Communities can be easily filtered and used as triggers for dropping a route (e.g., for invalid RPKI validation results) or adjusting the local_pref of a route (e.g., for unknown RPKI validation results).
 
