@@ -6,8 +6,10 @@ Nowadays, at an IXP there are usually a lot of peers running routers not capable
 This document is about a means to signal RPKI and BGPSec validation done at the route-server to peers. The way of signalling should be equal at all IXPs offering this service so that customers can easily consume this service.
 
 ## Objectives
-* RPKI validation results (Invalid, Valid, Unknown) must be signalled from the route-server to peers.
-* A spreading of the RPKI validation from one AS connected to the IXP
+1. RPKI validation results (Invalid, Valid, Unknown) must be signalled from the route-server to peers.
+2. BGPSec validation results must be signalled from the route-server to peers.
+3. A spreading of the RPKI and BGPSec validation results from one AS connected to the IXP 
+4. Existing BGP speakers must be easily changed to support this new feature (e.g., configuration).
 
 ## Current Situations
 * AMS-IX Falcon (http://www.ams-ix.net): AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
