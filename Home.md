@@ -8,8 +8,9 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 ## Objectives
 1. RPKI validation results (Invalid, Valid, Unknown) must be signalled from the route-server to peers.
 2. BGPSec validation results must be signalled from the route-server to peers.
-3. A spreading of the RPKI and BGPSec validation results from one AS connected to the IXP 
-4. Existing BGP speakers must be easily changed to support this new feature (e.g., configuration).
+3. A spreading of the RPKI and BGPSec validation results across AS boundaries must be avoided.
+4. The proposed solution must be easy to implement in up-to-date BGP speakers (e.g., configure a filter).
+5. The IXP (=AS number) signalling RPKI / BGPSec validation results must be identifiable by the peer receiving the BGP announcement.
 
 ## Current Situations
 * AMS-IX Falcon (http://www.ams-ix.net): AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
