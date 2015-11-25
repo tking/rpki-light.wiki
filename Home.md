@@ -17,6 +17,15 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 * Well-known BGP Communities (RFC1997) or Extended BGP Communities (RFC4630) could be used for this.
 * Well-known BGP communities / Extended BGP Communities can be easily filtered and used as triggers for dropping a route (e.g., for invalid RPKI validation results) or adjusting the local_pref of a route (e.g., for unknown RPKI validation results).
 
+### Objective 3
+* If Extended BGP Communities (RFC4630) are selected the non-transitive feature can be used meaning that these Extended BGP Communities are stripped from a route before a BGP speaker is exporting it to another AS.
+* If BGP Communities (RFC1997) are used we have to specify that a BGP speaker MUST strip these BGP Communities before a route is exported by a BGP speaker to another AS.
+
+### Objective 5
+* What is is benefit for this?
+* Is this objective really needed?
+* What is the use-case for this?
+
 ## Current Situations
 * AMS-IX Falcon (http://www.ams-ix.net): AMS-IX is already running a route-server in beta mode providing RPKI validation. For signalling the following BGP communities are used:
  * Prefix has ROA status: VALID (6777:65012)
