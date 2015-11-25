@@ -14,3 +14,6 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 * Lyonix (http://www.lyonix.net) / Rezopole: Is currently executing RPKI validation with sharing the result.
 * Nicix (http://www.nicix.net) / Rezopole: see Lyonix
 * JPNAP (http://www.jpnap.net/english/): RPKI validation is currently tested.
+
+## Related Work
+* BGP Prefix Origin Validation State Extended Community (https://datatracker.ietf.org/doc/draft-ietf-sidr-origin-validation-signaling): For iBGP there is already a draft that describes more or less what we are trying to do with eBGP
