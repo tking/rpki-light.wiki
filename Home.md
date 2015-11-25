@@ -14,7 +14,7 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 
 ## Discussion about Implementation
 ### Objective 1 & Objective 4
-* Well-known BGP Communities (RFC1997) or Extended BGP Communities (RFC4630) could be used for this.
+* Well-known BGP Communities (RFC1997) or Extended BGP Communities (RFC4360) could be used for this.
 * Well-known BGP communities / Extended BGP Communities can be easily filtered and used as triggers for dropping a route (e.g., for invalid RPKI validation results) or adjusting the local_pref of a route (e.g., for unknown RPKI validation results).
 
 ### Objective 3
