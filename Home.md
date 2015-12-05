@@ -10,7 +10,7 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 2. BGPSec validation results must be signalled from the route-server to peers.
 3. A spreading of the RPKI and BGPSec validation results across AS boundaries must be avoided.
 4. The proposed solution must be easy to implement in up-to-date BGP speakers (e.g., configure a filter).
-5. The IXP (=AS number) signalling RPKI / BGPSec validation results must be identifiable by the peer receiving the BGP announcement.
+5. <s>The IXP (=AS number) signalling RPKI / BGPSec validation results must be identifiable by the peer receiving the BGP announcement.</s>
 
 ## Discussion about Implementation
 ### Objective 1 & Objective 4
@@ -23,9 +23,12 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 
 ### Objective 5
 * <s>What is is benefit for this?</s>
-* Is this objective really needed?
-* What is the use-case for this?
-* One the Euro-IX Tech mailing list we all decided that this objective is not of relevance.
+* <s>Is this objective really needed?</s>
+* <s>What is the use-case for this?</s>
+* On the Euro-IX Tech mailing list we all decided that this objective is not of relevance.
+
+### Objective 3
+* BGPSec does not support route-servers at IXPs (https://tools.ietf.org/html/draft-sriram-bgpsec-design-choices-08#section-7.4). We have to fix this first before we can think about BGPSec validation at route-servers.
 
 ## Goals
 * Coin an Internet Draft that defines how RPKI and BGPSec validation results are signalled from a router-server to peers.
