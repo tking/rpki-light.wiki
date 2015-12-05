@@ -22,9 +22,10 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 * If BGP Communities (RFC1997) are used we have to specify that a BGP speaker MUST strip these BGP Communities before a route is exported by a BGP speaker to another AS.
 
 ### Objective 5
-* What is is benefit for this?
+* <s>What is is benefit for this?</s>
 * Is this objective really needed?
 * What is the use-case for this?
+* One the Euro-IX Tech mailing list we all decided that this objective is not of relevance.
 
 ## Goals
 * Coin an Internet Draft that defines how RPKI and BGPSec validation results are signalled from a router-server to peers.
