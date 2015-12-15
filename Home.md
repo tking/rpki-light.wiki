@@ -28,7 +28,9 @@ This document is about a means to signal RPKI and BGPSec validation done at the 
 * On the Euro-IX Tech mailing list we all decided that this objective is not of relevance.
 
 ### Objective 3
-* BGPSec does not support route-servers at IXPs (https://tools.ietf.org/html/draft-sriram-bgpsec-design-choices-08#section-7.4). We have to fix this first before we can think about BGPSec validation at route-servers.
+The latest version of the BGPSec specification supports transparent route-servers:
+* https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13
+* https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-ops-06
 
 ## Goals
 * Coin an Internet Draft that defines how RPKI and BGPSec validation results are signalled from a router-server to peers.
