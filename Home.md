@@ -47,7 +47,7 @@ The latest version of the BGPSec specification supports transparent route-server
 * JPNAP (http://www.jpnap.net/english/): RPKI validation is currently tested.
 
 ## Internet Drafts Implementing the Objectives
-* https://tools.ietf.org/html/draft-kklf-sidr-route-server-rpki-light-00
+* Objectives 1 + 3 + 5: https://tools.ietf.org/html/draft-kklf-sidr-route-server-rpki-light-00
 
 ## Related Work
 * BGP Prefix Origin Validation State Extended Community (https://datatracker.ietf.org/doc/draft-ietf-sidr-origin-validation-signaling): For iBGP there is already a draft that describes more or less what we are trying to do with eBGP
